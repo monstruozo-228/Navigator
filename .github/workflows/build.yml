@@ -35,7 +35,12 @@ jobs:
           sdkmanager "platform-tools" \
             "platforms;android-35" \
             "build-tools;35.0.0"
-          echo "ANDROIDSDK=$ANDROID_HOME" >> $GITHUB_ENV
+
+          echo "ANDROIDSDK=$ANDROID_HOME" >> "$GITHUB_ENV"
+
+          echo "Checking AIDL:"
+          ls -l "$ANDROID_HOME/build-tools/35.0.0/aidl"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/aidl"
 
       - name: Install Buildozer
         run: |
