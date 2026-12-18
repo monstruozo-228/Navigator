@@ -1,5 +1,5 @@
 
-name: Build Navigator APK
+name: Navigator Android APK
 
 on:
   workflow_dispatch:
@@ -7,54 +7,68 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
-  build:
+  android:
     runs-on: ubuntu-22.04
+    timeout-minutes: 180
 
     steps:
-      - name: Checkout
+      - name: Checkout project
         uses: actions/checkout@v4
 
-      - name: Set up Java
+      - name: Install Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Python
+      - name: Install Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v4
-
-      - name: Install Android packages
+      - name: Install Linux dependencies
         run: |
-          yes | sdkmanager --licenses
-          sdkmanager "platform-tools" \
-            "platforms;android-35" \
-            "build-tools;35.0.0"
-
-          echo "ANDROIDSDK=$ANDROID_HOME" >> "$GITHUB_ENV"
-
-          echo "Checking AIDL:"
-          ls -l "$ANDROID_HOME/build-tools/35.0.0/aidl"
-          test -x "$ANDROID_HOME/build-tools/35.0.0/aidl"
+          sudo apt-get update
+          sudo apt-get install -y \
+            git zip unzip \
+            build-essential \
+            autoconf automake libtool \
+            pkg-config cmake \
+            zlib1g-dev libncurses5-dev \
+            libncursesw5-dev libffi-dev \
+            libssl-dev libltdl-dev
 
       - name: Install Buildozer
         run: |
           python -m pip install --upgrade pip setuptools wheel
-          python -m pip install Cython==0.29.36 buildozer
+          python -m pip install Cython==0.29.36
+          python -m pip install buildozer==1.5.0
 
-      - name: Build APK
+      - name: Check project
         working-directory: Navigator
         run: |
+          test -f main.py
+          test -f buildozer.spec
+          echo "Project files found"
+
+      - name: Build APK with Buildozer
+        working-directory: Navigator
+        env:
+          JAVA_HOME: ${{ env.JAVA_HOME }}
+        run: |
+          unset ANDROID_HOME
+          unset ANDROID_SDK_ROOT
+          unset ANDROIDSDK
           buildozer -v android debug
 
-      - name: Upload APK
+      - name: Save APK
         uses: actions/upload-artifact@v4
         with:
           name: Navigator-APK
           path: Navigator/bin/*.apk
           if-no-files-found: error
+          retention-days: 7
