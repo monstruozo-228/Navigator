@@ -6,7 +6,7 @@ package.domain = org.navigator
 source.dir = .
 source.include_exts = py,json,png,txt
 version = 0.1.0
-requirements = python3,kivy==2.3.1
+requirements = python3,kivy==2.3.1,charset-normalizer==2.1.1
 orientation = landscape
 fullscreen = 0
 
