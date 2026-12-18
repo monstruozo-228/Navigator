@@ -1,0 +1,29 @@
+{
+  "points": [
+    {"id":"D501","label":"501В","node":"D501","type":"room"},
+    {"id":"D601","label":"601В","node":"D601","type":"room"},
+    {"id":"D602","label":"602В","node":"D602","type":"room"},
+    {"id":"D603","label":"603В","node":"D603","type":"room"},
+    {"id":"D604","label":"604В","node":"D604","type":"room"},
+    {"id":"D605","label":"605В","node":"D605","type":"room"},
+    {"id":"D606","label":"606В","node":"D606","type":"room"},
+    {"id":"D607","label":"607В","node":"D607","type":"room"},
+    {"id":"D608","label":"608В","node":"D608","type":"room"},
+    {"id":"D609","label":"609В","node":"D609","type":"room"},
+    {"id":"D610","label":"610В","node":"D610","type":"room"},
+    {"id":"D611","label":"611В","node":"D611","type":"room"},
+    {"id":"D612","label":"612В","node":"D612","type":"room"},
+    {"id":"D613","label":"613В","node":"D613","type":"room"},
+    {"id":"D615","label":"615В","node":"D615","type":"room"},
+    {"id":"D616","label":"616В","node":"D616","type":"room"},
+    {"id":"D617","label":"617В — мужской туалет","node":"D617","type":"toilet"},
+    {"id":"D618","label":"618В","node":"D618","type":"room"},
+    {"id":"D619","label":"619В","node":"D619","type":"room"},
+    {"id":"D620","label":"620В","node":"D620","type":"room"},
+    {"id":"D621","label":"621В","node":"D621","type":"room"},
+    {"id":"D622","label":"622В","node":"D622","type":"room"},
+    {"id":"D623","label":"623В — женский туалет","node":"D623","type":"toilet"},
+    {"id":"D624","label":"624В","node":"D624","type":"room"},
+    {"id":"D625","label":"625В","node":"D625","type":"room"}
+  ]
+}

@@ -1,0 +1,21 @@
+[app]
+title = Navigator 6 Floor
+package.name = navigator6
+package.domain = org.navigator
+source.dir = .
+source.include_exts = py,json,png,txt
+version = 0.1.0
+requirements = python3,kivy==2.3.1
+orientation = landscape
+fullscreen = 0
+android.api = 35
+android.minapi = 23
+android.archs = arm64-v8a, armeabi-v7a
+android.accept_sdk_license = True
+android.allow_backup = False
+android.private_storage = True
+android.permissions =
+
+[buildozer]
+log_level = 2
+warn_on_root = 1

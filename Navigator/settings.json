@@ -1,0 +1,12 @@
+{
+  "floor": 6,
+  "map_image": "floor_6.png",
+  "map_width": 1365,
+  "map_height": 449,
+  "meters_per_pixel": 0.05485,
+  "walking_speed_m_per_min": 75.0,
+  "calibration": "approximate: 66.25 m over about 1208 px, based on the 53-second corridor walk and assumed 75 m/min",
+  "route_color": [0.0, 0.72, 0.25, 1.0],
+  "start_color": [0.10, 0.42, 0.95, 1.0],
+  "finish_color": [0.95, 0.30, 0.12, 1.0]
+}

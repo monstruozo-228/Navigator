@@ -1,0 +1,589 @@
+{
+  "coordinate_system": {
+    "type": "image_pixels",
+    "width": 1365,
+    "height": 449,
+    "origin": "top_left"
+  },
+  "nodes": {
+    "C00": {
+      "x": 191,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C01": {
+      "x": 233,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C02": {
+      "x": 291,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C03": {
+      "x": 302,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C04": {
+      "x": 368,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C05": {
+      "x": 401,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C06": {
+      "x": 456,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C07": {
+      "x": 467,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C08": {
+      "x": 556,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C09": {
+      "x": 582,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C10": {
+      "x": 654,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C11": {
+      "x": 727,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C12": {
+      "x": 759,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C13": {
+      "x": 835,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C14": {
+      "x": 888,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C15": {
+      "x": 956,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C16": {
+      "x": 1010,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C17": {
+      "x": 1068,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C18": {
+      "x": 1102,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C19": {
+      "x": 1152,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C20": {
+      "x": 1219,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "C21": {
+      "x": 1246,
+      "y": 143,
+      "kind": "corridor"
+    },
+    "L01": {
+      "x": 233,
+      "y": 350,
+      "kind": "corridor"
+    },
+    "D501": {
+      "x": 203,
+      "y": 350,
+      "kind": "door_access",
+      "label": "501В",
+      "confidence": "inferred_from_door_symbol"
+    },
+    "D601": {
+      "x": 291,
+      "y": 117,
+      "kind": "door_access",
+      "label": "601В"
+    },
+    "D602": {
+      "x": 401,
+      "y": 114,
+      "kind": "door_access",
+      "label": "602В"
+    },
+    "D603": {
+      "x": 456,
+      "y": 112,
+      "kind": "door_access",
+      "label": "603В"
+    },
+    "D604": {
+      "x": 582,
+      "y": 112,
+      "kind": "door_access",
+      "label": "604В"
+    },
+    "D605": {
+      "x": 654,
+      "y": 112,
+      "kind": "door_access",
+      "label": "605В"
+    },
+    "D606": {
+      "x": 759,
+      "y": 113,
+      "kind": "door_access",
+      "label": "606В"
+    },
+    "D607": {
+      "x": 888,
+      "y": 112,
+      "kind": "door_access",
+      "label": "607В"
+    },
+    "D608": {
+      "x": 956,
+      "y": 112,
+      "kind": "door_access",
+      "label": "608В"
+    },
+    "D609": {
+      "x": 1068,
+      "y": 112,
+      "kind": "door_access",
+      "label": "609В"
+    },
+    "D610": {
+      "x": 1152,
+      "y": 114,
+      "kind": "door_access",
+      "label": "610В"
+    },
+    "D623": {
+      "x": 302,
+      "y": 174,
+      "kind": "door_access",
+      "label": "623В"
+    },
+    "D625": {
+      "x": 368,
+      "y": 166,
+      "kind": "door_access",
+      "label": "625В"
+    },
+    "D624": {
+      "x": 467,
+      "y": 174,
+      "kind": "door_access",
+      "label": "624В"
+    },
+    "D622": {
+      "x": 654,
+      "y": 170,
+      "kind": "door_access",
+      "label": "622В"
+    },
+    "D621": {
+      "x": 727,
+      "y": 174,
+      "kind": "door_access",
+      "label": "621В"
+    },
+    "D620": {
+      "x": 1010,
+      "y": 170,
+      "kind": "door_access",
+      "label": "620В"
+    },
+    "D619": {
+      "x": 1102,
+      "y": 174,
+      "kind": "door_access",
+      "label": "619В"
+    },
+    "STAIR2_APPROACH": {
+      "x": 854,
+      "y": 187,
+      "kind": "stair_approach",
+      "label": "подход к лестнице 2"
+    },
+    "STAIR2": {
+      "x": 879,
+      "y": 192,
+      "kind": "stair",
+      "label": "лестница 2"
+    },
+    "R01": {
+      "x": 1246,
+      "y": 208,
+      "kind": "corridor"
+    },
+    "R02": {
+      "x": 1219,
+      "y": 211,
+      "kind": "corridor"
+    },
+    "R03": {
+      "x": 1219,
+      "y": 402,
+      "kind": "corridor"
+    },
+    "D611": {
+      "x": 1282,
+      "y": 102,
+      "kind": "door_access",
+      "label": "611В"
+    },
+    "D618": {
+      "x": 1198,
+      "y": 175,
+      "kind": "door_access",
+      "label": "618В"
+    },
+    "D617": {
+      "x": 1200,
+      "y": 239,
+      "kind": "door_access",
+      "label": "617В"
+    },
+    "D616": {
+      "x": 1197,
+      "y": 298,
+      "kind": "door_access",
+      "label": "616В"
+    },
+    "D615": {
+      "x": 1203,
+      "y": 344,
+      "kind": "door_access",
+      "label": "615В"
+    },
+    "D612": {
+      "x": 1240,
+      "y": 241,
+      "kind": "door_access",
+      "label": "612В"
+    },
+    "D613": {
+      "x": 1239,
+      "y": 344,
+      "kind": "door_access",
+      "label": "613В"
+    },
+    "STAIR1": {
+      "x": 145,
+      "y": 143,
+      "kind": "stair",
+      "label": "лестница 1"
+    },
+    "STAIR3": {
+      "x": 1243,
+      "y": 402,
+      "kind": "stair",
+      "label": "лестница 3"
+    },
+    "R04": {
+      "x": 1246,
+      "y": 102,
+      "kind": "corridor"
+    },
+    "R18": {
+      "x": 1246,
+      "y": 175,
+      "kind": "corridor"
+    },
+    "R02A": {
+      "x": 1219,
+      "y": 239,
+      "kind": "corridor"
+    },
+    "R02B": {
+      "x": 1219,
+      "y": 298,
+      "kind": "corridor"
+    },
+    "R02C": {
+      "x": 1219,
+      "y": 344,
+      "kind": "corridor"
+    }
+  },
+  "edges": [
+    {
+      "from": "C00",
+      "to": "C01"
+    },
+    {
+      "from": "C01",
+      "to": "C02"
+    },
+    {
+      "from": "C02",
+      "to": "C03"
+    },
+    {
+      "from": "C03",
+      "to": "C04"
+    },
+    {
+      "from": "C04",
+      "to": "C05"
+    },
+    {
+      "from": "C05",
+      "to": "C06"
+    },
+    {
+      "from": "C06",
+      "to": "C07"
+    },
+    {
+      "from": "C07",
+      "to": "C08"
+    },
+    {
+      "from": "C08",
+      "to": "C09"
+    },
+    {
+      "from": "C09",
+      "to": "C10"
+    },
+    {
+      "from": "C10",
+      "to": "C11"
+    },
+    {
+      "from": "C11",
+      "to": "C12"
+    },
+    {
+      "from": "C12",
+      "to": "C13"
+    },
+    {
+      "from": "C13",
+      "to": "C14"
+    },
+    {
+      "from": "C14",
+      "to": "C15"
+    },
+    {
+      "from": "C15",
+      "to": "C16"
+    },
+    {
+      "from": "C16",
+      "to": "C17"
+    },
+    {
+      "from": "C17",
+      "to": "C18"
+    },
+    {
+      "from": "C18",
+      "to": "C19"
+    },
+    {
+      "from": "C19",
+      "to": "C20"
+    },
+    {
+      "from": "C20",
+      "to": "C21"
+    },
+    {
+      "from": "C01",
+      "to": "L01"
+    },
+    {
+      "from": "L01",
+      "to": "D501",
+      "status": "inferred_from_door_symbol"
+    },
+    {
+      "from": "C02",
+      "to": "D601"
+    },
+    {
+      "from": "C05",
+      "to": "D602"
+    },
+    {
+      "from": "C06",
+      "to": "D603"
+    },
+    {
+      "from": "C09",
+      "to": "D604"
+    },
+    {
+      "from": "C10",
+      "to": "D605"
+    },
+    {
+      "from": "C12",
+      "to": "D606"
+    },
+    {
+      "from": "C14",
+      "to": "D607"
+    },
+    {
+      "from": "C15",
+      "to": "D608"
+    },
+    {
+      "from": "C17",
+      "to": "D609"
+    },
+    {
+      "from": "C19",
+      "to": "D610"
+    },
+    {
+      "from": "C03",
+      "to": "D623"
+    },
+    {
+      "from": "C04",
+      "to": "D625"
+    },
+    {
+      "from": "C07",
+      "to": "D624"
+    },
+    {
+      "from": "C10",
+      "to": "D622"
+    },
+    {
+      "from": "C11",
+      "to": "D621"
+    },
+    {
+      "from": "C16",
+      "to": "D620"
+    },
+    {
+      "from": "C18",
+      "to": "D619"
+    },
+    {
+      "from": "C13",
+      "to": "STAIR2_APPROACH"
+    },
+    {
+      "from": "STAIR2_APPROACH",
+      "to": "STAIR2",
+      "status": "approximate_stair_connection"
+    },
+    {
+      "from": "C00",
+      "to": "STAIR1",
+      "status": "approximate_stair_connection"
+    },
+    {
+      "from": "R03",
+      "to": "STAIR3",
+      "status": "approximate_stair_connection"
+    },
+    {
+      "from": "C21",
+      "to": "R04"
+    },
+    {
+      "from": "R04",
+      "to": "D611"
+    },
+    {
+      "from": "C21",
+      "to": "R18"
+    },
+    {
+      "from": "R18",
+      "to": "D618"
+    },
+    {
+      "from": "R18",
+      "to": "R01"
+    },
+    {
+      "from": "R01",
+      "to": "R02"
+    },
+    {
+      "from": "R02",
+      "to": "R02A"
+    },
+    {
+      "from": "R02A",
+      "to": "R02B"
+    },
+    {
+      "from": "R02B",
+      "to": "R02C"
+    },
+    {
+      "from": "R02C",
+      "to": "R03"
+    },
+    {
+      "from": "R02A",
+      "to": "D617"
+    },
+    {
+      "from": "R02A",
+      "to": "D612"
+    },
+    {
+      "from": "R02B",
+      "to": "D616"
+    },
+    {
+      "from": "R02C",
+      "to": "D615"
+    },
+    {
+      "from": "R02C",
+      "to": "D613"
+    }
+  ],
+  "notes": [
+    "Граф оцифрован по фиолетовой разметке на плане 1.5; все рёбра двусторонние.",
+    "Положение дверных узлов приблизительное; привязка узлов 501В и трёх лестниц требует проверки на месте.",
+    "Лестницы не входят в список пользовательских пунктов; они являются транзитными узлами.",
+    "Масштаб приблизительный: около 66,25 м на 1208 пикселей по измеренному проходу и принятой скорости 75 м/мин.",
+    "Правая ветка дополнена промежуточными узлами, чтобы рёбра шли по прямым участкам разметки, а не срезали углы."
+  ]
+}
